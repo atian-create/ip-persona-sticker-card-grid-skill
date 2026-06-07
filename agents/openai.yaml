@@ -1,0 +1,6 @@
+interface:
+  display_name: "IP 人格贴纸卡片矩阵"
+  short_description: "把照片或卡通图做成 9/12 宫格角色卡"
+  default_prompt: "Use $ip-persona-sticker-card-grid：上传一张人物照片或卡通图，把它做成 3x4 的 12 个 IP 人格贴纸卡片。"
+policy:
+  allow_implicit_invocation: true
